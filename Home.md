@@ -1,4 +1,4 @@
-([Node.js wiki](https://github.com/HackYourFutureBelgium/Node.js/wiki), work in progress)
+([Node.js wiki](https://github.com/HackYourFutureBelgium/Node.js/wiki), [HTML & CSS wiki](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/wiki). works in progress)
 
 Overview of module concepts and learning objectives
 * js language features to be covered
